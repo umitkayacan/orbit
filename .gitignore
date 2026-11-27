@@ -1,0 +1,14 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# App bundle and DMG from scripts/build-app.sh
+build/
+
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+*.xcodeproj/
+xcuserdata/

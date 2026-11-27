@@ -2,7 +2,7 @@
 
 A macOS menu bar app for converting files. **Hold ⌥ Option while dragging a file** and a ring of formats opens under the cursor. Drop the file on a format and the result is saved next to the original. Nothing is uploaded; everything runs on your Mac.
 
-[▶ Watch the demo](docs/demo.mp4) (36 s)
+![Orbit demo: hold Option while dragging files to open the format ring](docs/demo.gif)
 
 It also creates files. Press **⌃⌥N** (or use menu bar → New File) to open the new-file ring. The file is created in the front Finder window's folder, or on the Desktop if Finder isn't in front. You can change the shortcut to any combination in Settings → New file.
 
